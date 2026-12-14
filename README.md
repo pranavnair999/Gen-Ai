@@ -56,12 +56,5 @@ Instead of manually comparing resumes with job descriptions and searching for in
 - Personalized learning recommendations for missing skills.
 - Integration with job portals and career platforms.
 
-## Author
 
-**Pranav Nair**
-
-- GitHub: [@pranavnair999](https://github.com/pranavnair999)
-
----
- If you find this project interesting, consider giving the repository a star!
 
